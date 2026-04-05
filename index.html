@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My PNG Project | Cultural Landmarks</title>
+  <!-- STEP 2: This line links the CSS file to HTML -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌺 Spirit of Papua New Guinea</h1>
+  <p>Cultural Landmarks & Living Traditions</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#landmarks">Landmarks</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <!-- HOME section -->
+  <section id="home">
+    <h2>Welcome to the Land of the Unexpected</h2>
+    <p style="font-size: 18px; margin-bottom: 15px;">Papua New Guinea is home to over 800 languages and ancient cultures. Explore sacred trails, highland festivals, and the iconic Parliament House.</p>
+    <div style="background: #f4e3c6; border-radius: 20px; padding: 15px; text-align: center;">
+      <strong>📍 Did you know?</strong> The Kokoda Track is a 96km memorial trail through the jungle. Many people trek it to honor the "Fuzzy Wuzzy Angels" who helped soldiers in WWII.
+    </div>
+  </section>
+
+  <!-- LANDMARKS section -->
+  <section id="landmarks">
+    <h2>🏞️ Sacred Places & Festivals</h2>
+    <div class="card-grid">
+      
+      <div class="card">
+       <img src="pics/k3.jpeg" alt="Kokoda Track jungle"><br>
+       <img src="pics/k2.jpeg" alt="Kokoda Track jungle"><br>
+       <img src="pics/k1.jpeg" alt="Kokoda Track jungle"><br>
+       <img src="pics/k6.jpeg" alt="Kokoda Track jungle">  
+      <h3>🥾 Kokoda Track</h3>
+        <p><strong>Oro Province</strong><br>Historic 96km trail across the Owen Stanley Range. A place of courage, memorials, and beautiful rainforest. Trekkers pay respect to the Fuzzy Wuzzy Angels.</p>
+      </div>
+
+      <div class="card">
+        <img src="pics/h4.jpeg" alt="Mount Hagen performer"><br>
+        <img src="pics/h3.jpeg" alt="Mount Hagen performer"><br>
+        <img src="pics/h1.jpeg" alt="Mount Hagen performer"><br>
+        <img src="pics/h6.jpeg" alt="Mount Hagen performer">
+        <h3>🎭 Mount Hagen Show</h3>
+        <p><strong>Western Highlands</strong><br>Over 100 tribes gather each August for "sing-sing" – traditional dance, feather headdresses, and face paint. It celebrates unity and culture.</p>
+      </div>
+
+      <div class="card">
+        <img src="pics/p1.jpeg" alt="Parliament House PNG"><br>
+        <img src="pics/p2.jpeg" alt="Parliament House PNG"><br>
+        <img src="pics/p3.jpeg" alt="Parliament House PNG"><br>
+        <img src="pics/p4.jpeg" alt="Parliament House PNG">
+        <h3>🏛️ Parliament House</h3>
+        <p><strong>Port Moresby</strong><br>Opened in 1984, its roof is inspired by Sepik spirit houses. Covered with traditional carvings representing PNG's many cultures.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT section -->
+  <section id="about">
+    <h2>📖 About This Project</h2>
+    <div class="about-flex">
+      <div class="about-text">
+        <p><strong>Why Papua New Guinea?</strong> PNG is one of the most culturally diverse nations on Earth. More than 800 languages are spoken, and each tribe has unique customs, songs, and ceremonies. This website was created by a student to share awareness about PNG's most important cultural landmarks.</p>
+        <p>I chose these four landmarks because they represent <strong>history (Kokoda)</strong>, <strong>celebration (Mount Hagen)</strong>, <strong>architecture (Parliament House)</strong> and <strong>living heritage (Huli Wigmen)</strong>. These are not just tourist spots — they are sacred places for the people of PNG.</p>
+        <div style="background: #e7dcc8; padding: 10px; border-radius: 20px; margin-top: 15px;">
+          🌏 <strong>Fast facts:</strong> PNG's national flag has the Bird of Paradise and Southern Cross. The country became independent in 1975.
+        </div>
+      </div>
+      <div class="about-fact">
+        <h3 style="color:#8b1e1e;">🌿 Land of the Unexpected</h3>
+        <p>More than 1,000 cultural groups. Some remote tribes still practice traditional ways of life. The Highlands region has tribes that only made contact with the outside world in the 1930s.</p>
+        <p>🎵 Every "sing-sing" tells a story passed down for generations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT section -->
+  <section id="contact">
+    <h2>📬 Get in Touch</h2>
+    <p>Want to learn more about visiting PNG or share your own experience? Send a message!</p>
+    <form class="contact-form" id="simpleForm">
+      <input type="text" id="nameInput" placeholder="Your name" required>
+      <input type="email" id="emailInput" placeholder="Email address" required>
+      <textarea rows="4" id="msgInput" placeholder="Write something about PNG culture..."></textarea>
+      <button type="submit">Send Message ✨</button>
+      <div id="confirmMsg" class="hidden-msg">✅ Thank you! Your message has been received. (demo)</div>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Spirit of PNG — Student Project for Web Design & Development</p>
+  <p>📍 Inspired by the cultural landmarks of Papua New Guinea | All images via Wikimedia Commons (educational use)</p>
+</footer>
+
+<script>
+  const form = document.getElementById('simpleForm');
+  const confirmDiv = document.getElementById('confirmMsg');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    confirmDiv.style.display = 'block';
+    form.reset();
+    setTimeout(() => {
+      confirmDiv.style.display = 'none';
+    }, 3000);
+  });
+</script>
+
+</body>
+</html>
